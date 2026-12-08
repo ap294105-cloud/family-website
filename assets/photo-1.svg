@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-labelledby="title1">
+  <title id="title1">Family Photo 1 Placeholder</title>
+  <rect width="300" height="300" fill="#e8f5e9"/>
+  <circle cx="150" cy="115" r="42" fill="#81c784"/>
+  <path d="M55 260c12-52 52-80 95-80s83 28 95 80z" fill="#66bb6a"/>
+  <text x="150" y="285" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#2e7d32">Family Photo 1</text>
+</svg>

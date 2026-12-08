@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-labelledby="title3">
+  <title id="title3">Family Photo 3 Placeholder</title>
+  <rect width="300" height="300" fill="#fff3e0"/>
+  <rect x="65" y="95" width="170" height="125" rx="12" fill="#ffb74d"/>
+  <polygon points="150,45 50,110 250,110" fill="#ef6c00"/>
+  <rect x="130" y="155" width="40" height="65" rx="4" fill="#fff8e1"/>
+  <text x="150" y="285" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#e65100">Family Photo 3</text>
+</svg>
