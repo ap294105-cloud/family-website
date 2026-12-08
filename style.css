@@ -47,12 +47,36 @@ form {
     border-radius: 8px;
 }
 
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input, textarea, button {
+    font-family: inherit;
+    font-size: 1rem;
+}
+
 input, textarea {
     width: 100%;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 4px;
     box-sizing: border-box; /* Fixes padding width issues */
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.honeypot {
+    display: none;
 }
 
 button {
