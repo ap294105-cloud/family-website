@@ -2,6 +2,12 @@
     box-sizing: border-box;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
 body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     margin: 0;
@@ -32,7 +38,34 @@ header {
     background-color: #2e7d32;
     color: white;
     text-align: center;
-    padding: 2rem 1rem;
+    padding: 2rem 1rem 1.5rem;
+}
+
+.site-nav {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0 0;
+    padding: 0;
+}
+
+.site-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.35rem 0.75rem;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.site-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.site-nav a:focus-visible {
+    outline-color: #fff;
 }
 
 main {
